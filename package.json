@@ -1,0 +1,14 @@
+{
+  "name": "indieyard-store-license-sdk",
+  "version": "1.0.0",
+  "description": "Zero-dependency License API tester (GUI + CLI) and game engine integration examples for Indieyard Store (Levels 1-3).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "gui": "node tester/gui-server.mjs",
+    "cli": "node tester/cli.mjs"
+  }
+}
